@@ -21,6 +21,9 @@ layout: default
   </header>
   <div class="profile-contact">
     <a class="contact-email" href="mailto:{{ site.email }}">{{ site.email }}</a>
+    {% if site.calendly_url and site.calendly_url != empty %}
+      <a href="{{ site.calendly_url | escape }}">Book a meeting</a>
+    {% endif %}
     <nav class="profile-socials" aria-label="Professional profiles">
       <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Scholar</a>
       <a href="https://www.linkedin.com/in/zhengyang-jason-qi/">LinkedIn</a>
