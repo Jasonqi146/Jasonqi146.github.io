@@ -1,6 +1,6 @@
 # Customize
 
-Here we will give you some tips on how to customize the website. One important thing to note is that **ALL** the changes you make should be done on the **main** branch of your repository. The `gh-pages` branch is automatically overwritten every time you make a change to the main branch.
+This site's source lives on `master`. GitHub Actions builds the site and publishes the result to `gh-pages`.
 
 ## Project structure
 
@@ -58,9 +58,23 @@ You can create new pages by adding new Markdown files in the [\_pages](_pages/) 
 
 ## Creating new blog posts
 
-To create a new blog post, you can add a new Markdown file in the [\_posts](_posts/) directory. The [name of the file must follow](https://jekyllrb.com/docs/posts/#creating-posts) the format `YYYY-MM-DD-title.md`. The easiest way to do this is to copy an existing blog post and modify it. Note that some blog posts have optional fields in the [frontmatter](https://jekyllrb.com/docs/front-matter/) that are used to enable specific behaviors or functions.
+On a Mac, double-click [bin/new-post.command](bin/new-post.command) to open a new Markdown draft. You can also create a file in `_drafts/` yourself. Git ignores new drafts by default. This repository is public, so keep private writing out of commits and leave the two tracked templates unchanged.
 
-If you want to create blog posts that are not ready to be published, but you want to track it with git, you can create a [\_drafts](https://jekyllrb.com/docs/posts/#drafts) directory and store them there.
+Use a plain heading for the title. The first paragraph becomes the summary on the blog page. No YAML is required.
+
+```markdown
+# How I take reading notes
+
+I start with the question that made me open the paper.
+
+## The first pass
+
+I write down what I expect to learn before reading the abstract.
+```
+
+To preview drafts locally, run `bundle exec jekyll serve --drafts` and open `http://localhost:4000/blog/`.
+
+To publish, move the file to [\_posts](_posts/) and name it `YYYY-MM-DD-short-name.md`. Use the publication date and a unique short name for that year. Commit the file and push to `master`. For example, `_posts/2026-12-23-reading-notes.md` appears at `/blog/2026/reading-notes/`. The blog list and feed update automatically.
 
 ## Creating new projects
 

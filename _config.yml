@@ -2,7 +2,8 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: blank # the website title (if blank, full name will be used instead)
+title: Zhengyang Qi
+author: Zhengyang Qi
 first_name: Zhengyang
 middle_name:
 last_name: Qi
@@ -131,17 +132,15 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: notes # blog_name will be displayed in your blog page
-blog_description: research notes, paper critiques, and working thoughts on evaluation, post-training, and complex systems
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
 # Pagination
 pagination:
-  enabled: true
+  enabled: false
 
 related_blog_posts:
-  enabled: true
+  enabled: false
   max_related: 5
 
 # Giscus comments (RECOMMENDED)
@@ -264,8 +263,14 @@ plugins:
   - jekyll-twitter-plugin
   - jemoji
 
-# Sitemap settings
+# Default layouts and sitemap settings
 defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      render_with_liquid: false
   - scope:
       path: "assets"
     values:
@@ -279,7 +284,8 @@ sass:
 # -----------------------------------------------------------------------------
 
 jekyll-minifier:
-  exclude: ["robots.txt", "assets/js/search/*.js", "assets/libs/**/*"]
+  # Sass already compresses main.css. Avoid minifying the icon fonts a second time.
+  exclude: ["robots.txt", "assets/js/search/*.js", "assets/libs/**/*", "assets/css/main.css", "assets/css/main.css.map"]
   uglifier_args:
     harmony: true
 

@@ -1,0 +1,20 @@
+{% if include.posts.size == 0 %}
+  <p class="post-description">No posts yet.</p>
+{% else %}
+  <ul class="simple-post-list">
+    {% for post in include.posts %}
+      <li>
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+        <div>
+          <h2>
+            <a href="{{ post.redirect | default: post.url | relative_url }}">{{ post.title | escape }}</a>
+          </h2>
+          {% assign summary = post.description | default: post.excerpt | strip_html | normalize_whitespace %}
+          {% if summary != blank %}
+            <p>{{ summary | truncate: 160 | escape_once }}</p>
+          {% endif %}
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+{% endif %}

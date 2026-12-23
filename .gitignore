@@ -11,3 +11,8 @@ assets/libs/
 node_modules/
 vendor
 .idea
+
+# Keep unpublished writing out of this public repository.
+_drafts/*
+!_drafts/paper-critique-template.md
+!_drafts/research-note-template.md
