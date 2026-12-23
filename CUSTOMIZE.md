@@ -20,7 +20,7 @@ The project is structured as follows, focusing on the main components that you w
 ├── 📂 _includes/: contains code parts that are included in the main HTML file
 │   └── 📄 news.liquid: defines the news section layout in the about page
 ├── 📂 _layouts/: contains the layouts to choose from in the frontmatter of the Markdown files
-├── 📂 _news/: the news that will appear in the news section in the about page
+├── 📂 _drafts/: local Markdown drafts and two tracked templates
 ├── 📂 _pages/: contains the pages of the website
 |   └── 📄 404.md: 404 page (page not found)
 ├── 📂 _posts/: contains the blog posts
@@ -50,7 +50,7 @@ What this means is, if there is no resume data defined in [\_config.yml](_config
 
 ## Modifying the user and repository information
 
-The user and repository information is defined in [\_data/repositories.yml](_data/repositories.yml). You can add as many users and repositories as you want. Both informations are used in the `repositories` section.
+The theme's optional repositories section uses `_data/repositories.yml`. This site lists projects in [\_projects](_projects/) instead.
 
 ## Creating new pages
 
@@ -82,7 +82,7 @@ You can create new projects by adding new Markdown files in the [\_projects](_pr
 
 ## Adding some news
 
-You can add news in the about page by adding new Markdown files in the [\_news](_news/) directory. There are currently two types of news: inline news and news with a link. News with a link take you to a new page while inline news are displayed directly in the about page. The easiest way to create yours is to copy an existing news and modify it.
+Use the [blog](#creating-new-blog-posts) for dated updates. The homepage does not use the theme's optional `_news/` collection.
 
 ## Adding Collections
 
