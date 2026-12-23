@@ -6,6 +6,22 @@ introduction: >
   I am a Founding Research Scientist at Listen Labs. Previously, I worked at Snorkel AI and Scale AI on agent training, evaluation, and reward modeling.
 ---
 
+<section class="editorial-section" aria-labelledby="news-heading">
+  <div class="section-label">
+    <h2 id="news-heading">News</h2>
+  </div>
+  <div class="section-body news-list">
+    <p>
+      <time datetime="2026-12">Dec 2026</time>
+      <span>Our papers <a href="https://openreview.net/forum?id=ddJW429f5j">OSWorld 2.0</a> and <a href="https://openreview.net/forum?id=mMGYtEzsho">Learning to Simulate Individuals from Macro Social Signals</a> were accepted to <strong>ICLR 2027</strong>. I’ll also serve as a <a href="/talks/">reviewer for ICML 2027</a>.</span>
+    </p>
+    <p>
+      <time datetime="2026-10">Oct 2026</time>
+      <span>We released <a href="https://arxiv.org/abs/2604.01375v4">The Hitchhikers Guide to Rubric Quality Understanding and Enrichment</a>, an expanded version of our RIFT workshop paper.</span>
+    </p>
+  </div>
+</section>
+
 <section class="editorial-section research-section" aria-labelledby="research-heading">
   <div class="section-label">
     <h2 id="research-heading">Research</h2>

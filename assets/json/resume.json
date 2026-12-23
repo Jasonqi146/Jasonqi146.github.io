@@ -142,6 +142,10 @@
   ],
   "volunteer": [
     {
+      "organization": "International Conference on Machine Learning (ICML 2027)",
+      "position": "Reviewer"
+    },
+    {
       "organization": "Cal Hacks Foundation",
       "position": "Volunteer Judge, Cal Hacks 13.0",
       "startDate": "2026-10-23",
@@ -189,10 +193,24 @@
   "publications": [
     {
       "name": "Learning to Simulate Individuals from Macro Social Signals",
-      "publisher": "arXiv preprint arXiv:2610.07062, 2026",
-      "releaseDate": "2026-10-05",
+      "publisher": "International Conference on Learning Representations (ICLR 2027)",
+      "releaseDate": "2027",
       "url": "https://arxiv.org/abs/2610.07062",
       "summary": "Introduces macro2mind, which uses GRPO with prediction-market signals to learn behavioral reasoning that transfers to individual simulation."
+    },
+    {
+      "name": "OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks",
+      "publisher": "International Conference on Learning Representations (ICLR 2027)",
+      "releaseDate": "2027",
+      "url": "https://arxiv.org/abs/2606.29537",
+      "summary": "A benchmark of long-horizon, real-world computer-use tasks with verifiable end-state evaluation; advised project design, research direction, and paper writing"
+    },
+    {
+      "name": "The Hitchhikers Guide to Rubric Quality Understanding and Enrichment",
+      "publisher": "arXiv:2604.01375v4, 2026",
+      "releaseDate": "2026-10-02",
+      "url": "https://arxiv.org/abs/2604.01375v4",
+      "summary": "Extends RIFT with 720 controlled tests of nine rubric failure modes, including cases where less important criteria carry too much weight."
     },
     {
       "name": "RIFT: A Rubric Failure Mode Taxonomy and Automated Diagnostics",
@@ -200,13 +218,6 @@
       "releaseDate": "2026",
       "url": "https://openreview.net/forum?id=tCxZYDLvuu",
       "summary": "Introduces a taxonomy and automated diagnostics for detecting rubric failure modes before they corrupt evaluation or reward signals"
-    },
-    {
-      "name": "OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks",
-      "publisher": "arXiv preprint, 2026",
-      "releaseDate": "2026",
-      "url": "https://arxiv.org/abs/2606.29537",
-      "summary": "A benchmark of long-horizon, real-world computer-use tasks with verifiable end-state evaluation; advised project design, research direction, and paper writing"
     },
     {
       "name": "Automating Benchmark Design",

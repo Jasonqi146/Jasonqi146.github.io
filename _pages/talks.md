@@ -11,7 +11,7 @@ nav_order: 3
 ## Academic Service
 
 - **ACL Rolling Review (ARR):** Regular Reviewer (ongoing).
-- **Conference reviewing:** ICLR 2027, AAAI 2027, ICML 2026, NeurIPS 2026, ICLR 2026, AAAI 2026, and NeurIPS 2025.
+- **Conference reviewing:** ICML 2027, ICLR 2027, AAAI 2027, ICML 2026, NeurIPS 2026, ICLR 2026, AAAI 2026, and NeurIPS 2025.
 - **ICML 2026 Silver Reviewer Award.**
 - **Cal Hacks 13.0:** Volunteer Judge, October 23–25, 2026.
 

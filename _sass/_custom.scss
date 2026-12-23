@@ -268,6 +268,22 @@ hr {
 .section-body > p:last-child {
   margin-bottom: 0;
 }
+.news-list p {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  align-items: baseline;
+  gap: 0 12px;
+  margin-bottom: 12px;
+}
+.news-list time {
+  font-size: 13px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.news-list a {
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+}
 .experience-entry + .experience-entry,
 .education-entry + .education-entry {
   margin-top: 24px;
@@ -679,6 +695,9 @@ hr {
   }
   .editorial-section {
     padding: 28px 0;
+  }
+  .news-list p {
+    grid-template-columns: 1fr;
   }
   .entry-heading {
     display: block;
